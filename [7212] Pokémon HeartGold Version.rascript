@@ -1964,8 +1964,9 @@ achievement(
     trigger = checkSaveLoaded() &&
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDCB0) >= 1 &&
-              getSavefileData("16-bit", 0xDCB0) <= 960 &&
-              prev(getSavefileData("16-bit", 0xDCB0)) > 960
+              getSavefileData("16-bit", 0xDCB0) <= 80.0 * 30 &&
+              __ornext(prev(getSavefileData("16-bit", 0xDCB0)) > 80.0 * 30 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -1976,7 +1977,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDCDC) >= 50 &&
               getSavefileData("16-bit", 0xDCDC) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDCDC)) < 50
+              __ornext(prev(getSavefileData("16-bit", 0xDCDC)) < 50 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -1987,7 +1989,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDD08) >= 60 &&
               getSavefileData("16-bit", 0xDD08) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDD08)) < 60
+              __ornext(prev(getSavefileData("16-bit", 0xDD08)) < 60 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -1998,7 +2001,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDD34) >= 130 &&
               getSavefileData("16-bit", 0xDD34) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDD34)) < 130
+              __ornext(prev(getSavefileData("16-bit", 0xDD34)) < 130 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -2009,7 +2013,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDD60) >= 70 &&
               getSavefileData("16-bit", 0xDD60) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDD60)) < 70
+              __ornext(prev(getSavefileData("16-bit", 0xDD60)) < 70 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -2020,7 +2025,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDD8C) >= 500 &&
               getSavefileData("16-bit", 0xDD8C) <= 5000 &&
-              prev(getSavefileData("16-bit", 0xDD8C)) < 500
+              __ornext(prev(getSavefileData("16-bit", 0xDD8C)) < 500 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -2029,9 +2035,10 @@ achievement(
     id = 646898, badge = "741082", set = 45860,
     trigger = checkSaveLoaded() &&
               getMapID() == 0x119 &&
-              getSavefileData("16-bit", 0xDDB8) >= 16384 &&
-              getSavefileData("16-bit", 0xDDB8) <= 50000 &&
-              prev(getSavefileData("16-bit", 0xDDB8)) < 16384
+              getSavefileData("16-bit", 0xDDB8) >= 16.0 * 1024 &&
+              getSavefileData("16-bit", 0xDDB8) <= 50.0 * 1024 &&
+              __ornext(prev(getSavefileData("16-bit", 0xDDB8)) < 16.0 * 1024 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -2042,7 +2049,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDDE4) >= 100 &&
               getSavefileData("16-bit", 0xDDE4) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDDE4)) < 100
+              __ornext(prev(getSavefileData("16-bit", 0xDDE4)) < 100 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -2051,9 +2059,10 @@ achievement(
     id = 646900, badge = "741084", set = 45860,
     trigger = checkSaveLoaded() &&
               getMapID() == 0x119 &&
-              getSavefileData("16-bit", 0xDE10) >= 100 &&
+              getSavefileData("16-bit", 0xDE10) >= 55 &&
               getSavefileData("16-bit", 0xDE10) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDE10)) < 100
+              __ornext(prev(getSavefileData("16-bit", 0xDE10)) < 55 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
@@ -2064,7 +2073,8 @@ achievement(
               getMapID() == 0x119 &&
               getSavefileData("16-bit", 0xDE3C) >= 9 &&
               getSavefileData("16-bit", 0xDE3C) <= 1000 &&
-              prev(getSavefileData("16-bit", 0xDE3C)) < 9
+              __ornext(prev(getSavefileData("16-bit", 0xDE3C)) < 9 ||
+                       prev(getSavefileData("16-bit", 0xDE10)) == 0xFFFF)
 )
 
 achievement(
