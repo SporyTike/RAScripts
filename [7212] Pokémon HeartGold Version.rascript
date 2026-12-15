@@ -1756,7 +1756,7 @@ achievement(
 
 achievement(
     title = "Berry Waste Disposal", points = 10,
-    description = "Score 20.000 points or more in the Wi-Fi Club minigame \"Swalot Plop\".",
+    description = "Score 40.000 points or more in the Wi-Fi Club minigame \"Swalot Plop\".",
     id = 650178, badge = "742617", set = 45861,
     trigger = checkSaveLoaded() &&
               checkHeapLoaded(0x0B) &&
@@ -1764,12 +1764,12 @@ achievement(
               getField2DataStateID() == 0x5B &&
               getMinigameSwalotPlopState() == 0x0B &&
               prev(getMinigameSwalotPlopState()) == 0x0A &&
-              getMinigameSwalotPlopPlayerScore() >= 20000
+              getMinigameSwalotPlopPlayerScore() >= 40000
 )
 
 achievement(
     title = "Clownish Behavior", points = 10,
-    description = "Score 25.000 points or more in the Wi-Fi Club minigame \"Mime Jr. Top\".",
+    description = "Score 35.000 points or more in the Wi-Fi Club minigame \"Mime Jr. Top\".",
     id = 650180, badge = "742619", set = 45861,
     trigger = checkSaveLoaded() &&
               checkHeapLoaded(0x0B) &&
@@ -1777,7 +1777,7 @@ achievement(
               getField2DataStateID() == 0x5C &&
               getMinigameMimeJrTopState() == 0x10 &&
               prev(getMinigameMimeJrTopState()) == 0x0F &&
-              getMinigameMimeJrTopPlayerScore() >= 25000
+              getMinigameMimeJrTopPlayerScore() >= 35000
 )
 
 achievement(
