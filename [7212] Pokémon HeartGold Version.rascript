@@ -1773,11 +1773,10 @@ achievement(
     id = 650180, badge = "742619", set = 45861,
     trigger = checkSaveLoaded() &&
               checkHeapLoaded(0x0B) &&
-              checkHeapLoaded(0x75) &&
+              checkHeapLoaded(0x71) &&
               getField2DataStateID() == 0x5C &&
-              getMinigameMimeJrTopState() == 0x0E &&
-              prev(getMinigameMimeJrTopState()) >= 0x0C &&
-              prev(getMinigameMimeJrTopState()) <= 0x0D &&
+              getMinigameMimeJrTopState() == 0x10 &&
+              prev(getMinigameMimeJrTopState()) == 0x0F &&
               getMinigameMimeJrTopPlayerScore() >= 25000
 )
 
@@ -1789,8 +1788,8 @@ achievement(
               checkHeapLoaded(0x0B) &&
               checkHeapLoaded(0x75) &&
               getField2DataStateID() == 0x5D &&
-              getMinigameWobbuffetPopState() == 0x0B &&
-              prev(getMinigameWobbuffetPopState()) == 0x0A &&
+              getMinigameWobbuffetPopState() == 0x08 &&
+              prev(getMinigameWobbuffetPopState()) == 0x07 &&
               getMinigameWobbuffetPopPlayerScore() >= 50000
 )
 
