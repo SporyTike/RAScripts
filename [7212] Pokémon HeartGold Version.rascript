@@ -1726,7 +1726,7 @@ achievement(
               getMapID() == 0x218 &&
               checkHeapLoaded(0xA0) &&
               getVoltorbFlipLevel() >= 50 &&
-              getVoltorbFlipLevel() <= 59 &&
+              getVoltorbFlipLevel() <= 79 &&
               checkVoltOrbFlipLevelComplete()
 )
 
@@ -1738,7 +1738,7 @@ achievement(
               getMapID() == 0x218 &&
               checkHeapLoaded(0xA0) &&
               getVoltorbFlipLevel() >= 60 &&
-              getVoltorbFlipLevel() <= 69 &&
+              getVoltorbFlipLevel() <= 79 &&
               checkVoltOrbFlipLevelComplete()
 )
 
